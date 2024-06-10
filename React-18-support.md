@@ -16,7 +16,7 @@ const generateProduct = () => {
 
 const products = generateProduct()
 const store = new Store()
-store.add("query","");
+store.create("query","");
 
 const Component = ({ name }: any) => {
 
